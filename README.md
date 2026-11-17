@@ -1,7 +1,7 @@
 # csharp-openhab-rest-client test app
 
 A single web page that calls every method of
-[csharp-openhab-rest-client](https://github.com/Michdo93/csharp-openhab-rest-client) 2.0.0 –
+[csharp-openhab-rest-client](https://github.com/Michdo93/csharp-openhab-rest-client) 2.0.1 –
 153 REST methods and 25 event streams – through the
 [backend](https://github.com/Michdo93/csharp-openhab-rest-client-backend).
 
